@@ -499,3 +499,5 @@
 254.https://leetcode.com/problems/resulting-string-after-adjacent-removals/
 
 255.https://leetcode.com/problems/valid-arrangement-of-pairs/
+
+256.https://leetcode.com/problems/minimum-average-difference/
