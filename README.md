@@ -501,3 +501,5 @@
 255.https://leetcode.com/problems/valid-arrangement-of-pairs/
 
 256.https://leetcode.com/problems/minimum-average-difference/
+
+257.https://leetcode.com/problems/match-substring-after-replacement/
