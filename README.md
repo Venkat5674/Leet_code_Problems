@@ -503,3 +503,5 @@
 256.https://leetcode.com/problems/minimum-average-difference/
 
 257.https://leetcode.com/problems/match-substring-after-replacement/
+
+258.https://leetcode.com/problems/replace-elements-in-an-array
