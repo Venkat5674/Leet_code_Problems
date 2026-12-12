@@ -505,3 +505,5 @@
 257.https://leetcode.com/problems/match-substring-after-replacement/
 
 258.https://leetcode.com/problems/replace-elements-in-an-array
+
+259.https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
