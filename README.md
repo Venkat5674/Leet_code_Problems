@@ -507,3 +507,5 @@
 258.https://leetcode.com/problems/replace-elements-in-an-array
 
 259.https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
+
+260.https://leetcode.com/problems/replace-all-digits-with-characters/
