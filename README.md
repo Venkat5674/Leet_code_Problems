@@ -509,3 +509,5 @@
 259.https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
 
 260.https://leetcode.com/problems/replace-all-digits-with-characters/
+
+261.https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
