@@ -511,3 +511,5 @@
 260.https://leetcode.com/problems/replace-all-digits-with-characters/
 
 261.https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
+
+262.https://leetcode.com/problems/find-all-groups-of-farmland/
