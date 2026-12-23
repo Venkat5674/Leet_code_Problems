@@ -513,3 +513,5 @@
 261.https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
 
 262.https://leetcode.com/problems/find-all-groups-of-farmland/
+
+263.https://leetcode.com/problems/total-appeal-of-a-string/
